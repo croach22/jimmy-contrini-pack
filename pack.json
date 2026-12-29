@@ -1,0 +1,9 @@
+{
+  "pack": "jimmy-contrini",
+  "name": "Jimmy Contrini",
+  "client": "Jimmy Contrini (Media Engineering)",
+  "about": "Scripted talking-head shorts: the script said well in order, wide/tight crops by paragraph, white word-by-word captions with lime accent words and one lime punchline block, the dark on-screen title, the scrambling name card, a tense electronic bed.",
+  "look": ["look/compile.json", "look/reframe.json", "look/captions.json", "look/cues.json"],
+  "glossary": "glossary.json",
+  "sounds": "sounds/: the bed and the name-card, pluck, inhale and thud effects from Jimmy's studio pack"
+}

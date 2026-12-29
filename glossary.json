@@ -1,0 +1,14 @@
+{
+ "pack": "jimmy-contrini",
+ "about": "Jimmy Contrini, founder of Media Engineering: short scripted videos on running a media team.",
+ "terms": [
+  {"display": "Jimmy Contrini", "aliases": ["Jimmy Contreni", "Jimmy Contrini's"], "who": "the speaker"},
+  {"display": "Media Engineering", "who": "Jimmy's company"},
+  {"display": "SOPs", "aliases": ["S.O.P.s", "SOP's", "sops"], "who": "standard operating procedures"},
+  {"display": "linktw.in", "aliases": ["Link Twin", "Link Twins", "LinkTwin", "Linktwin"], "who": "the deep-link site Jimmy recommends"},
+  {"display": "linktw.in's", "aliases": ["Link Twin's", "Link Twins'"], "who": "the deep-link site Jimmy recommends"},
+  {"display": "Leila", "aliases": ["Layla", "Lila"], "who": "a client Jimmy names in his scripts"},
+  {"display": "Julian Dorey", "aliases": ["Julian Dory", "Julian Dorie"], "who": "a podcaster Jimmy names"},
+  {"display": "Leila's", "aliases": ["Layla's", "Lila's"], "who": "a client Jimmy names in his scripts"}
+ ]
+}

@@ -1,0 +1,88 @@
+{
+  "auto": [
+    "namecard",
+    "music"
+  ],
+  "title": {
+    "font": "Inter",
+    "weight": 800,
+    "color": "#1C1924",
+    "max_px": 104,
+    "top": 60,
+    "bottom": 290,
+    "left": 60,
+    "width": 960,
+    "tracking_em": -0.03,
+    "line_height": 1.0,
+    "align": "center",
+    "anchor": "bottom",
+    "fit_width": true
+  },
+  "namecard": {
+    "title": "JIMMY CONTRINI",
+    "sub": "Founder, Media Engineering",
+    "section": 1,
+    "seconds": 4,
+    "left": 90,
+    "top": 1610,
+    "width": 640,
+    "height": 120,
+    "font": "JetBrains Mono",
+    "weight": 500,
+    "px": 44,
+    "color": "#FDFDFE",
+    "background": "#1C1924",
+    "background_opacity": 0.88,
+    "align": "left",
+    "line_height": 1.2,
+    "card": {
+      "bar": "#B2D456",
+      "subColor": "#B2D456",
+      "subPx": 27,
+      "scramble": true
+    },
+    "sounds": [
+      "scramble",
+      "lock"
+    ]
+  },
+  "music": {
+    "file": "sounds/tense-electronic_41s.mp3",
+    "db": -14.07,
+    "overlap": 2.4,
+    "fade_in": 0.05,
+    "fade_between": 0.3,
+    "fade_out": 1.2,
+    "duck_shape": [
+      -0.15,
+      0.0,
+      0.5,
+      1.1
+    ]
+  },
+  "sounds": {
+    "scramble": {
+      "file": "sounds/name-card_scramble.mp3",
+      "db": 15.77
+    },
+    "lock": {
+      "file": "sounds/name-card_lock.mp3",
+      "db": -9.68,
+      "offset": 0.37
+    },
+    "inhale": {
+      "file": "sounds/lead-in_inhale.mp3",
+      "db": -7.97,
+      "ends_on_word": true
+    },
+    "thud": {
+      "file": "sounds/hit_thud.mp3",
+      "db": 12.3,
+      "duck": -4
+    },
+    "pluck": {
+      "file": "sounds/list_pluck.mp3",
+      "db": 11.73
+    }
+  }
+}

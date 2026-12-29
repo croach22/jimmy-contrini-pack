@@ -1,0 +1,10 @@
+{
+  "mode": "fixed-crops",
+  "fixed": {
+    "crops": {
+      "wide": { "zoom": 1.0, "cx": 0.5, "top_px": 0 },
+      "tight": { "zoom": 1.15, "cx": 0.5, "top_px": -177 }
+    },
+    "alternate": ["wide", "tight"]
+  }
+}

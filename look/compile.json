@@ -1,0 +1,11 @@
+{
+  "max_gap": 0.45,
+  "tail": 1.0,
+  "brief": null,
+  "cut": {
+    "mode": "pads",
+    "from_voice": true
+  },
+  "join": 0.45,
+  "export_bitrate": "11M"
+}
